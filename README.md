@@ -2,38 +2,6 @@
 > [!NOTE]
 > This project is still in development, and is not yet complete. Please be patient with us as we work on it, and please report any bugs you find to the Discord server (specifically on the #`bug-report` forum) or the Issues page on this repository. Thank you for your support!
 
-<div align="center">
-  <img  
-  alt="Web Dashers" 
-  src="./wd_branding/wordmark/wordmark_1080.png" 
-  />
-  <p>
-  <strong>A modded Geometry Dash demo with extra features added!</strong>
-  </p>
-  <a 
-  href="https://web-dashers.github.io/" 
-  target="_blank">
-    <img 
-    width="279" 
-    height="89" 
-    alt="PlayOnline" 
-    src="https://github.com/user-attachments/assets/830fc500-f289-4b96-9686-4fbb5b9af3f5" 
-    />
-  </a>
-  &nbsp;
-  <a 
-  href="https://discord.gg/h6xYNUBFnq" 
-  target="_blank">
-    <img 
-    width="279" 
-    height="89" 
-    alt="JoinTheDiscord" 
-    src="https://github.com/user-attachments/assets/285a9de1-e72a-491a-9dd4-3d31887e73b2" 
-    />
-  </a>
-</div>
-
----
 
 ## Features currently implemented:
 - **Main Menu** - A mostly fully working main menu with all 2.1 levels.
