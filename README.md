@@ -1,31 +1,103 @@
 
 > [!NOTE]
-> This project is still in development, and is not yet complete. 
+> This project is still in development, and is not yet complete. where trying to uptate to latest version
 
 
-## Features currently implemented:
-- **Main Menu** - A mostly fully working main menu with all 2.1 levels.
-- **Online Levels** - You can play online levels, and create your own!
-- **Icon Kit** - A working Icon Kit with different colors and icons to choose from! (Currently not including 2.2 icons.)
-- **Different Gamemodes** - Just about every gamemode is implemented currently, with the exception of the Swing.
-- **Extra Settings** - You can enable and disable things like Noclip or Show Hitboxes from the settings menu, along with other settings, like the level percentage!
+ # Geometry Dash
 
-## Things currently in development:
-- **Practice Mode** - Although an early version of Practice mode is already in the game, we hope to make a completely working Practice Mode with no bugs at all.
-- **Level Editor** - We wish to add a fully working level editor, with all of the objects in Geometry Dash to choose from, and more! Currently, the editor is very run down and still needs a big amount of it's features to be added.
-- **Slopes** - Slopes are almost done, but we need to get their physics correct with other speed portals. 
+> A fast-paced rhythm platformer where you jump, fly, and dodge obstacles while syncing your movements to the music.
 
-<sub> beg pinkdev to please finish slopes faster he is taking too long<sub>
+## About
 
-## What we hope to see added in the future:
-- **All Gamemodes** - Currently, every gamemode except the Swing has been implemented. There is a chance it will, and will not be added.
-- **All Objects Working** - In the current state of Web Dashers, you might notice some objects seem to be bugged, such as a lack of animations, and coloring being incorrect.
+Geometry Dash is a rhythm-based platform game focused on timing, precision, and challenging levels.
 
-### Come try out the WIP Web Dashers demo at:
-**[web-dashers.github.io](https://web-dashers.github.io/)**
+This project brings the Geometry Dash experience to the web, with a playable interface, levels, icons, settings, and more.
 
-<sub> Last updated: 8/7/2026
+## ✨ Features
+
+* Playable Geometry Dash-style levels
+* Music-based gameplay
+* Multiple game modes
+* Custom icons and colors
+* Gameplay settings
+* chievements and progress
+* Level progress percentage
+* Multiple levels
+* Level editor
+* Play directly in the browser
+* Full-screen support
+
+## 🎮 Game Modes
+
+The project supports several gameplay modes, including:
+
+* Cube
+* Ship
+* Ball
+* UFO
+* Wave
+* Robot
+* Spider
+
+## 🏆 Achievements
+
+Players can unlock achievements by completing challenges, progressing through levels, and discovering features throughout the game.
+
+More achievements will be added over time.
+
+##  Levels
+
+The game includes challenging levels with different difficulties, obstacles, mechanics, and music.
+
+New levels and gameplay features are planned for future updates.
+
+## 🏗️ Level Editor
+
+A level editor allows players to create and experiment with their own levels using different objects, obstacles, triggers, and gameplay elements.
+
+## Settings
+
+The settings menu includes options for customizing the gameplay experience.
+
+Planned options include:
+
+* Full screen
+* Practice mode
+* Hitbox display
+* Music and sound controls
+* Gameplay preferences
+
+## 🌐 Play Online
+
+The project is designed to run directly in a modern web browser without requiring a traditional installation.
+
+## Development
+
+This project is actively being developed. Features may change, and some parts may still be unfinished.
+
+If you find a bug, please report it so it can be investigated and fixed.
+
+## Roadmap
+
+* [x] Main menu
+* [x] Basic gameplay
+* [x] Multiple game modes
+* [x] Custom icons
+* [ ] More achievements
+* [ ] More levels
+* [ ] Improved level editor
+* [ ] More objects and triggers
+* [ ] Additional gameplay features
+* [ ] More customization
+
+## ❤️ Credits
+
+Thanks to everyone who contributes to the project, tests the game, reports bugs, and helps improve it.
+
+## ⚠️ Disclaimer
+
+This is an independent web project and is not affiliated with or endorsed by RobTop Games.
 
 ---
-> - <sub>Special thanks to all of the people that help the project by contributing, and Please support us by starring the repo, as it helps us out a ton!!<sub>
-> - <sub>Also, please report bugs found to the Discord server or the Issues page on github, just please dont be annoying about it, and don't make bug reports about bugs already being worked on or ones that are already known about.<sub>
+
+**Have fun and keep playing! 🎮**
